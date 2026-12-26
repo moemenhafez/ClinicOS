@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../ClinicOS.BLL/ClinicOS.BLL.csproj" />
+  <Project Path="../ClinicOS.DAL/ClinicOS.DAL.csproj" />
   <Project Path="ClinicOS.csproj" />
 </Solution>
